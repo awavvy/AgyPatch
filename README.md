@@ -6,20 +6,16 @@
 
 <p>
   <a href="https://github.com/awavvy/AgyPatch/releases/latest">
-    <img src="https://img.shields.io/github/v/release/awavvy/AgyPatch?style=for-the-badge&logo=github&logoColor=00FF66&color=00FF66&labelColor=003311" alt="Релиз" />
+    <img src="https://img.shields.io/github/v/release/awavvy/AgyPatch?style=for-the-badge&logo=github&logoColor=FFFFFF&color=FFFFFF&labelColor=18181B" alt="Релиз" />
   </a>
   <a href="https://github.com/awavvy/AgyPatch/releases">
-    <img src="https://img.shields.io/github/downloads/awavvy/AgyPatch/total?style=for-the-badge&logo=icloud&logoColor=00FF66&color=00FF66&labelColor=003311" alt="Скачивания" />
+    <img src="https://img.shields.io/github/downloads/awavvy/AgyPatch/total?style=for-the-badge&logo=icloud&logoColor=FFFFFF&color=FFFFFF&labelColor=18181B" alt="Скачивания" />
   </a>
-  <img src="https://img.shields.io/badge/WINDOWS-10%20%2F%2011-00FF66?style=for-the-badge&logo=windows&logoColor=00FF66&labelColor=003311" alt="Windows" />
+  <img src="https://img.shields.io/badge/WINDOWS-10%20%2F%2011-FFFFFF?style=for-the-badge&logo=windows&logoColor=FFFFFF&labelColor=18181B" alt="Windows" />
   <a href="LICENSE">
-    <img src="https://img.shields.io/badge/ЛИЦЕНЗИЯ-MIT-00FF66?style=for-the-badge&logo=opensourceinitiative&logoColor=00FF66&labelColor=003311" alt="MIT" />
+    <img src="https://img.shields.io/badge/ЛИЦЕНЗИЯ-MIT-FFFFFF?style=for-the-badge&logo=opensourceinitiative&logoColor=FFFFFF&labelColor=18181B" alt="MIT" />
   </a>
 </p>
-
-<br />
-
-<img src="./assets/agypatch-preview.png" alt="AgyPatch — интерфейс" width="660" />
 
 </div>
 
@@ -60,7 +56,7 @@
 
 <div align="center">
   <a href="https://github.com/awavvy/AgyPatch/releases/latest">
-    <img src="https://img.shields.io/badge/СКАЧАТЬ_ПОСЛЕДНИЙ_РЕЛИЗ-AGYPATCH.EXE-00FF66?style=for-the-badge&logo=githubactions&logoColor=00FF66&labelColor=003311" alt="Скачать" />
+    <img src="https://img.shields.io/badge/СКАЧАТЬ_ПОСЛЕДНИЙ_РЕЛИЗ-AGYPATCH.EXE-FFFFFF?style=for-the-badge&logo=githubactions&logoColor=FFFFFF&labelColor=18181B" alt="Скачать" />
   </a>
 </div>
 
@@ -81,7 +77,7 @@
 <details>
 <summary><b>Утилита не видит установленный Antigravity</b></summary>
 
-Убедитесь, что `AgyPatch.exe` запущен с правами администратора, а приложения установлены по стандартным путям. Если проблема сохраняется — откройте [Issue](https://github.com/awavvy/AgyPatch/issues).
+Убедитесь, что `AgyPatch.exe` запущен от имени администратора, а приложения установлены по стандартным путям. Если проблема сохраняется — откройте [Issue](https://github.com/awavvy/AgyPatch/issues).
 
 </details>
 
