@@ -5,16 +5,10 @@
 Утилита для проверки статуса, патчинга и безопасного отката проверок доступности (*eligibility gates*) в приложениях **Antigravity**.
 
 <p>
-  <a href="https://github.com/awavvy/AgyPatch/releases/latest">
-    <img src="https://img.shields.io/github/v/release/awavvy/AgyPatch?style=for-the-badge&logo=github&logoColor=FFFFFF&color=FFFFFF&labelColor=18181B" alt="Релиз" />
-  </a>
-  <a href="https://github.com/awavvy/AgyPatch/releases">
-    <img src="https://img.shields.io/github/downloads/awavvy/AgyPatch/total?style=for-the-badge&logo=icloud&logoColor=FFFFFF&color=FFFFFF&labelColor=18181B" alt="Скачивания" />
-  </a>
+  <a href="https://github.com/awavvy/AgyPatch/releases/latest"><img src="https://img.shields.io/github/v/release/awavvy/AgyPatch?style=for-the-badge&logo=github&logoColor=FFFFFF&color=FFFFFF&labelColor=18181B" alt="Релиз" /></a>
+  <a href="https://github.com/awavvy/AgyPatch/releases"><img src="https://img.shields.io/github/downloads/awavvy/AgyPatch/total?style=for-the-badge&logo=icloud&logoColor=FFFFFF&color=FFFFFF&labelColor=18181B" alt="Скачивания" /></a>
   <img src="https://img.shields.io/badge/WINDOWS-10%20%2F%2011-FFFFFF?style=for-the-badge&logo=windows&logoColor=FFFFFF&labelColor=18181B" alt="Windows" />
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/ЛИЦЕНЗИЯ-MIT-FFFFFF?style=for-the-badge&logo=opensourceinitiative&logoColor=FFFFFF&labelColor=18181B" alt="MIT" />
-  </a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/ЛИЦЕНЗИЯ-MIT-FFFFFF?style=for-the-badge&logo=opensourceinitiative&logoColor=FFFFFF&labelColor=18181B" alt="MIT" /></a>
 </p>
 
 </div>
@@ -55,9 +49,7 @@
 4. Выберите нужное действие (или **Пропатчить всё**) с помощью `↑` / `↓` и нажмите `Enter`.
 
 <div align="center">
-  <a href="https://github.com/awavvy/AgyPatch/releases/latest">
-    <img src="https://img.shields.io/badge/СКАЧАТЬ_ПОСЛЕДНИЙ_РЕЛИЗ-AGYPATCH.EXE-FFFFFF?style=for-the-badge&logo=githubactions&logoColor=FFFFFF&labelColor=18181B" alt="Скачать" />
-  </a>
+  <a href="https://github.com/awavvy/AgyPatch/releases/latest"><img src="https://img.shields.io/badge/СКАЧАТЬ_ПОСЛЕДНИЙ_РЕЛИЗ-AGYPATCH.EXE-FFFFFF?style=for-the-badge&logo=githubactions&logoColor=FFFFFF&labelColor=18181B" alt="Скачать" /></a>
 </div>
 
 > [!WARNING]
