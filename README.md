@@ -1,25 +1,25 @@
 <div align="center">
 
-# <a href="https://github.com/awavvy">awavvy</a><a href="https://github.com/awavvy/AgyPatch">/AgyPatch</a>
+# AgyPatch
 
 Утилита для проверки статуса, патчинга и безопасного отката проверок доступности (*eligibility gates*) в приложениях **Antigravity**.
 
 <p>
   <a href="https://github.com/awavvy/AgyPatch/releases/latest">
-    <img src="https://img.shields.io/github/v/release/awavvy/AgyPatch?style=for-the-badge&logo=github&logoColor=black&color=00FF66&labelColor=003311" alt="Релиз" />
+    <img src="https://img.shields.io/github/v/release/awavvy/AgyPatch?style=for-the-badge&logo=github&logoColor=00FF66&color=00FF66&labelColor=003311" alt="Релиз" />
   </a>
   <a href="https://github.com/awavvy/AgyPatch/releases">
-    <img src="https://img.shields.io/github/downloads/awavvy/AgyPatch/total?style=for-the-badge&logo=icloud&logoColor=black&color=00FF66&labelColor=003311" alt="Скачивания" />
+    <img src="https://img.shields.io/github/downloads/awavvy/AgyPatch/total?style=for-the-badge&logo=icloud&logoColor=00FF66&color=00FF66&labelColor=003311" alt="Скачивания" />
   </a>
-  <img src="https://img.shields.io/badge/WINDOWS-10%20%2F%2011-00FF66?style=for-the-badge&logo=windows&logoColor=black&labelColor=003311" alt="Windows" />
+  <img src="https://img.shields.io/badge/WINDOWS-10%20%2F%2011-00FF66?style=for-the-badge&logo=windows&logoColor=00FF66&labelColor=003311" alt="Windows" />
   <a href="LICENSE">
-    <img src="https://img.shields.io/badge/ЛИЦЕНЗИЯ-MIT-00FF66?style=for-the-badge&logo=opensourceinitiative&logoColor=black&labelColor=003311" alt="MIT" />
+    <img src="https://img.shields.io/badge/ЛИЦЕНЗИЯ-MIT-00FF66?style=for-the-badge&logo=opensourceinitiative&logoColor=00FF66&labelColor=003311" alt="MIT" />
   </a>
 </p>
 
 <br />
 
-<img src="https://raw.githubusercontent.com/awavvy/AgyPatch/main/assets/preview.png?v=2" alt="AgyPatch — интерфейс" width="660" />
+<img src="./assets/agypatch-preview.png" alt="AgyPatch — интерфейс" width="660" />
 
 </div>
 
@@ -56,11 +56,11 @@
 1. Скачайте актуальный `AgyPatch-*.exe` со [страницы последнего релиза](https://github.com/awavvy/AgyPatch/releases/latest).
 2. *(При необходимости)* Откройте **Свойства** файла → поставьте галочку **Разблокировать**.
 3. Запустите `AgyPatch.exe` и подтвердите запрос прав администратора.
-4. Выберите нужную цель (или **Пропатчить всё**) с помощью `↑` / `↓` и нажмите `Enter`.
+4. Выберите нужное действие (или **Пропатчить всё**) с помощью `↑` / `↓` и нажмите `Enter`.
 
 <div align="center">
   <a href="https://github.com/awavvy/AgyPatch/releases/latest">
-    <img src="https://img.shields.io/badge/СКАЧАТЬ_ПОСЛЕДНИЙ_РЕЛИЗ-AGYPATCH.EXE-00FF66?style=for-the-badge&logo=githubactions&logoColor=black&labelColor=003311" alt="Скачать" />
+    <img src="https://img.shields.io/badge/СКАЧАТЬ_ПОСЛЕДНИЙ_РЕЛИЗ-AGYPATCH.EXE-00FF66?style=for-the-badge&logo=githubactions&logoColor=00FF66&labelColor=003311" alt="Скачать" />
   </a>
 </div>
 
@@ -81,7 +81,7 @@
 <details>
 <summary><b>Утилита не видит установленный Antigravity</b></summary>
 
-Убедитесь, что `AgyPatch.exe` запущен от имени администратора, а приложения установлены по стандартным путям. Если проблема сохраняется — откройте [Issue](https://github.com/awavvy/AgyPatch/issues).
+Убедитесь, что `AgyPatch.exe` запущен с правами администратора, а приложения установлены по стандартным путям. Если проблема сохраняется — откройте [Issue](https://github.com/awavvy/AgyPatch/issues).
 
 </details>
 
