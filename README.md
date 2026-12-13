@@ -12,10 +12,6 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/ЛИЦЕНЗИЯ-MIT-FFFFFF?style=for-the-badge&logo=opensourceinitiative&logoColor=FFFFFF&labelColor=18181B" alt="MIT" /></a>
 </p>
 
-<br/>
-
-<img src="assets/demo.svg" alt="AgyPatch Terminal Preview" width="760" />
-
 </div>
 
 ---
@@ -76,8 +72,6 @@ python manager.py
 
 ```text
 AgyPatch/
-├── assets/
-│   └── demo.svg              # Превью интерфейса терминала
 ├── agy_patch.py              # Основная логика патчинга
 ├── agy_unshackle.py          # Модуль снятия ограничений
 ├── antigravity_patcher.py    # Работа с бинарными/целевыми файлами
