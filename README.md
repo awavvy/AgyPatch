@@ -1,6 +1,6 @@
 <div align="center">
 
-# AgyPatch
+# AgyPatch `v1.01`
 
 Утилита для проверки статуса, патчинга и безопасного отката проверок доступности (*eligibility gates*) в приложениях **Antigravity**.
 
@@ -60,7 +60,7 @@
 ```bash
 git clone https://github.com/notwavvy/AgyPatch.git
 cd AgyPatch
-python manager.py
+python agy_patch.py
 ```
 
 > [!WARNING]
@@ -72,7 +72,7 @@ python manager.py
 
 ```text
 AgyPatch/
-├── agy_patch.py              # Основная логика патчинга
+├── agy_patch.py              # Автономная точка входа, парсер PE и меню
 ├── agy_unshackle.py          # Модуль снятия ограничений
 ├── antigravity_patcher.py    # Работа с бинарными/целевыми файлами
 ├── manager.py                # Точка входа и интерактивное меню
