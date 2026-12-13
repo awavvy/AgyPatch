@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="360" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+  <!-- Window controls -->
+  <circle cx="24" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="22" r="6" fill="#27c93f"/>
+  <text x="400" y="26" fill="#8b949e" font-family="JetBrains Mono, Consolas, monospace" font-size="12" text-anchor="middle">AgyPatch — Administrator</text>
+  <line x1="0" y1="42" x2="800" y2="42" stroke="#30363d" stroke-width="1"/>
+
+  <!-- ASCII / FastFetch Header -->
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="13">
+    <text x="28" y="74" fill="#ffffff" font-weight="bold">    ___              ____        __       __  </text>
+    <text x="28" y="92" fill="#e6edf3" font-weight="bold">   /   | ____ ___  _/ __ \____ _/ /______/ /_ </text>
+    <text x="28" y="110" fill="#c9d1d9" font-weight="bold">  / /| |/ __ `/ / / / /_/ / __ `/ __/ ___/ __ \</text>
+    <text x="28" y="128" fill="#8b949e" font-weight="bold"> / ___ / /_/ / /_/ / ____/ /_/ / /_/ /__/ / / /</text>
+    <text x="28" y="146" fill="#6e7681" font-weight="bold">/_/  |_\__, /\__, /_/    \__,_/\__/\___/_/ /_/ </text>
+    <text x="28" y="164" fill="#484f58" font-weight="bold">      /____//____/                             </text>
+
+    <!-- System & Status Info -->
+    <text x="440" y="78" fill="#58a6ff" font-weight="bold">OS:</text>
+    <text x="530" y="78" fill="#c9d1d9">Windows 11 (Admin)</text>
+
+    <text x="440" y="100" fill="#58a6ff" font-weight="bold">Agy IDE:</text>
+    <text x="530" y="100" fill="#3fb950">● Patched (.agybak)</text>
+
+    <text x="440" y="122" fill="#58a6ff" font-weight="bold">Agy 2.0:</text>
+    <text x="530" y="122" fill="#d29922">○ Ready to patch</text>
+
+    <text x="440" y="144" fill="#58a6ff" font-weight="bold">Agy CLI:</text>
+    <text x="530" y="144" fill="#3fb950">● Patched (.agybak)</text>
+
+    <text x="440" y="166" fill="#58a6ff" font-weight="bold">VS Code Ext:</text>
+    <text x="530" y="166" fill="#d29922">○ Ready to patch</text>
+
+    <line x1="28" y1="190" x2="772" y2="190" stroke="#30363d" stroke-width="1"/>
+
+    <!-- Interactive Menu -->
+    <text x="28" y="218" fill="#8b949e">Выберите действие (↑/↓ навигация, Enter выбор, Esc/q выход):</text>
+
+    <rect x="28" y="232" width="744" height="26" rx="4" fill="#1f6feb" fill-opacity="0.2" stroke="#1f6feb" stroke-width="1"/>
+    <text x="40" y="250" fill="#ffffff" font-weight="bold">❯  [1] Пропатчить всё (Agy IDE, Agy 2.0, CLI, Ext)</text>
+    <text x="40" y="278" fill="#c9d1d9">   [2] Проверить статус компонентов</text>
+    <text x="40" y="304" fill="#c9d1d9">   [3] Откатить изменения (восстановить из .agybak)</text>
+    <text x="40" y="330" fill="#8b949e">   [4] Выход</text>
+  </g>
+</svg>
